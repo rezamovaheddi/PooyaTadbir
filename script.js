@@ -187,39 +187,6 @@ contactForm?.addEventListener('input', () => {
   document.getElementById('form-note').textContent = '';
 });
 
-/* ---------- Journal article reader ---------- */
-(function articles() {
-  const dialog = $('#article-reader');
-  const content = $('#article-reader-content');
-  const close = $('.article-reader-close', dialog || document);
-  if (!dialog || !content || !close) return;
-  let opener = null;
-  $$('#news [data-article]').forEach(button => {
-    button.addEventListener('click', () => {
-      const template = document.getElementById(button.dataset.article);
-      if (!template || dialog.open) return;
-      content.replaceChildren(template.content.cloneNode(true));
-      const title = $('h2', content);
-      if (title) title.id = 'article-reader-title';
-      opener = button;
-      opener.focus({ preventScroll: true });
-      dialog.showModal();
-      dialog.scrollTop = 0;
-    });
-  });
-  close.addEventListener('click', () => dialog.close());
-  dialog.addEventListener('click', e => {
-    if (e.target !== dialog) return;
-    const rect = dialog.getBoundingClientRect();
-    if (e.clientX < rect.left || e.clientX > rect.right ||
-        e.clientY < rect.top || e.clientY > rect.bottom) dialog.close();
-  });
-  dialog.addEventListener('close', () => {
-    opener?.focus({ preventScroll: true });
-    content.replaceChildren();
-  });
-})();
-
 /* ---------- Smooth in-page anchor with sticky-header offset ---------- */
 (function anchors() {
   $$('a[href^="#"]').forEach(a => {
