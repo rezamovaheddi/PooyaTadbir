@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none" role="img" aria-label="لوگوی پویا تدبیر کارآمد">
+  <!-- Lightbulb glass -->
+  <path d="M21 37.5c-4.6-2.7-8-7-8-12.5C13 17.6 19.7 11 28 11s15 6.6 15 14c0 5.5-3.4 9.8-8 12.5"
+        stroke="#1E58C6" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Screw base -->
+  <path d="M21 41h22M21 47h22M23 53h18" stroke="#1E58C6" stroke-width="3" stroke-linecap="round"/>
+  <!-- Sprout stem -->
+  <path d="M28 39V24" stroke="#16A878" stroke-width="2.6" stroke-linecap="round"/>
+  <!-- Left leaf -->
+  <path d="M28 30c-4.2 0-7.4-2.3-7.4-6 4.2 0 7.4 2.3 7.4 6Z" fill="#16A878"/>
+  <!-- Right leaf -->
+  <path d="M28 24c0-4.2 3.2-7 7.4-7 0 4.2-3.2 7-7.4 7Z" fill="#16A878"/>
+</svg>

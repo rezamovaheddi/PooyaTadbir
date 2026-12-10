@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="fa">
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title>پویا تدبیر کارآمد | هلدینگ دانش‌بنیان انتقال دانش و صادرات قطعات باتری و صنعتی</title>
+  <meta name="description" content="پویا تدبیر کارآمد؛ هلدینگ دانش‌بنیان فعال در انتقال دانش فنی، تولید و صادرات قطعات باتری و صنعتی. راهکارهای مهندسی، توسعه محصول و همکاری‌های فنی با صنایع سراسر دنیا." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css?v=glass-5" />
+</head>
+<body>
+ 
+  <!-- ===== Floating glass header ===== -->
+  <header class="glass-header" id="siteHeader">
+    <div class="container glass-header__inner">
+      <a href="./index.html" class="glass-brand" aria-label="پویا تدبیر کارآمد — صفحه اصلی">
+        <img class="glass-brand__logo" src="./assets/logo-src.jpg" width="46" height="46" alt="لوگوی پویا تدبیر کارآمد" loading="eager" />
+        <span class="glass-brand__text">
+          <b>پویا تدبیر کارآمد</b>
+          <i>دانش‌بنیان · انتقال دانش و صادرات</i>
+        </span>
+      </a>
+
+      <nav class="glass-links" id="navMenu" aria-label="منوی اصلی">
+        <a href="./contact.html">تماس با ما</a>
+        <a href="./about.html">درباره ما</a>
+        <a href="#transfer">دانش‌بنیان</a>
+        <a href="#news" class="has-badge">اخبار<span class="badge-new">جدید</span></a>
+        <a href="#platform-preview">خدمات</a>
+      </nav>
+
+      <div class="glass-actions">
+        <div class="contact-menu" id="contactMenu">
+          <button type="button" class="contact-trigger" id="contactMenuTrigger" aria-haspopup="true" aria-expanded="false" aria-controls="contactMenuPanel">
+            <span class="material-symbols-outlined" aria-hidden="true">support_agent</span>
+            <span class="contact-trigger__label">تماس سریع</span>
+            <svg class="contact-trigger__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="contact-menu__panel" id="contactMenuPanel" role="menu" aria-label="راه‌های ارتباطی">
+            <span class="contact-menu__title">راه‌های ارتباط سریع</span>
+            <a href="tel:02166066284" role="menuitem" class="contact-menu__item">
+              <span class="contact-menu__icon contact-menu__icon--teal" aria-hidden="true"><span class="material-symbols-outlined">call</span></span>
+              <span class="contact-menu__text"><b>تماس تلفنی</b><i class="mono" dir="ltr">۰۲۱-۶۶۰۶۶۲۸۴</i></span>
+            </a>
+            <a href="https://wa.me/982166066284" target="_blank" rel="noopener" role="menuitem" class="contact-menu__item">
+              <span class="contact-menu__icon contact-menu__icon--wa" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></span>
+              <span class="contact-menu__text"><b>واتساپ</b><i>گفتگوی آنلاین با تیم</i></span>
+            </a>
+            <a href="mailto:h.attaran@gmail.com" role="menuitem" class="contact-menu__item">
+              <span class="contact-menu__icon contact-menu__icon--navy" aria-hidden="true"><span class="material-symbols-outlined">mail</span></span>
+              <span class="contact-menu__text"><b>ایمیل</b><i class="mono" dir="ltr">h.attaran@gmail.com</i></span>
+            </a>
+            <a href="./contact.html" role="menuitem" class="contact-menu__item contact-menu__item--link">
+              <span class="contact-menu__icon contact-menu__icon--soft" aria-hidden="true"><span class="material-symbols-outlined">arrow_outward</span></span>
+              <span class="contact-menu__text"><b>صفحه تماس با ما</b><i>فرم درخواست و اطلاعات تماس</i></span>
+            </a>
+          </div>
+        </div>
+        <button type="button" class="mobile-toggle" id="mobileToggle" aria-label="باز کردن منو" aria-controls="navMenu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ===== Hero (dark industrial) ===== -->
+    <section class="hero-section" id="top">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <!-- Right content column -->
+        <div class="hero-content">
+          
+
+          <h3 class="hero-title">پویا تدبیر کارآمد</h3>
+
+          <p class="hero-desc">
+            پویا تدبیر کارآمد با تلفیق مهندسی دقیق، توسعه‌ی محصول و شبکه‌ی فنی بین‌المللی،
+            پلی میان فناوری‌های پیشرفته و صنایع هدف شماست. از طراحی تا تولید و تحویل، در هر مرحله در کنار شما.
+          </p>
+
+          <div class="hero-actions">
+            <a href="./contact.html" class="btn-ghost-glass hero-cta-pill hero-cta-ghost">
+              <span>درخواست همکاری</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+            <a href="#transfer" class="btn-primary hero-cta-pill">
+              <span>مشاهده‌ی محصولات</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Floating widgets -->
+      <aside class="floating-dock" aria-label="دسترسی سریع">
+<a href="tel:02166066284" class="dock-btn dock-btn--teal" title="تماس تلفنی">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.35 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.35 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        </a>
+        <a href="#" class="dock-btn dock-btn--whatsapp" title="واتساپ">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+        </a>
+      </aside>
+
+      <a href="#news" class="floating-currency" title="تحلیل بازار" aria-label="تحلیل بازار">$</a>
+    </section>
+
+    <!-- ===== Overlapping features bar ===== -->
+    <section class="features-strip-section" aria-label="مزیت‌های کلیدی">
+      <div class="container">
+        <div class="features-card">
+          <div class="features-grid">
+
+            <div class="feature-item">
+              <div class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M24 8a10 10 0 0 0-6.2 17.9c1.4 1.1 2.4 2.7 2.4 4.6h7.6c0-1.9 1-3.5 2.4-4.6A10 10 0 0 0 24 8z"/>
+                  <path d="M19 34h10M20 38h8"/>
+                </svg>
+              </div>
+              <h3 class="feature-title">دانش‌بنیان رسمی</h3>
+              <p class="feature-subtitle">مجوز دانش‌بنیان و تمرکز بر فناوری</p>
+            </div>
+
+            <div class="feature-item">
+              <div class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="24" cy="24" r="15"/>
+                  <path d="M9 24h30"/>
+                  <path d="M24 9c5 4 5 26 0 30M24 9c-5 4-5 26 0 30"/>
+                </svg>
+              </div>
+              <h3 class="feature-title">صادرات تخصصی</h3>
+              <p class="feature-subtitle">قطعات الکترونیک، باتری، انرژی و صنعتی</p>
+            </div>
+
+            <div class="feature-item">
+              <div class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="8" y="17" width="30" height="16" rx="3"/>
+                  <path d="M42 21v8"/>
+                  <path d="M24 19l-5 5h6l-4 5"/>
+                </svg>
+              </div>
+              <h3 class="feature-title">فناوری باتری و انرژی</h3>
+              <p class="feature-subtitle">تأمین قطعات و سیستم‌های قابل شارژ</p>
+            </div>
+
+            <div class="feature-item">
+              <div class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="15" y="15" width="18" height="18" rx="2"/>
+                  <rect x="20.5" y="20.5" width="7" height="7"/>
+                  <path d="M21 11v4M27 11v4M21 33v4M27 33v4M11 21h4M11 27h4M33 21h4M33 27h4"/>
+                </svg>
+              </div>
+              <h3 class="feature-title">مهندسی دقیق</h3>
+              <p class="feature-subtitle">طراحی و ساخت سیستم‌های ابزار دقیق</p>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== About / why PTK ===== -->
+    <section class="section section-about section-why" id="about" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <div class="about-copy">
+          <span class="section-tag">درباره‌ی پویا تدبیر کارآمد</span>
+          <h2 class="section-title" id="about-title">چرا پویا تدبیر کارآمد را انتخاب کنیم؟</h2>
+          <p class="about-lead">پویا تدبیر کارآمد یک مجموعه‌ی کوچک و چابک است که از سال ۱۳۹۲ در زمینه‌ی طراحی و ساخت سیستم‌های ابزار دقیق فعالیت می‌کند؛ مجموعه‌ای خصوصی با تمرکز بر خدمات مهندسی و تخصصی و مشتریان ایرانی که مسیر انتقال دانش فنی و صادرات قطعات باتری و صنعتی را برای صنایع پیشرو هموار می‌سازد.</p>
+          <dl class="about-facts">
+            <div><dt>سال تأسیس</dt><dd>۱۳۹۲</dd></div>
+            <div><dt>صنعت</dt><dd>خدمات مهندسی و تخصصی</dd></div>
+            <div><dt>نوع مالکیت</dt><dd>خصوصی</dd></div>
+            <div><dt>نوع فعالیت</dt><dd>شرکت ایرانی با مشتریان داخلی</dd></div>
+          </dl>
+          <a class="btn-primary about-cta" href="./contact.html">
+            <span>ثبت درخواست همکاری</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M17 7L7 17M17 7H7M17 7v10"/></svg>
+          </a>
+        </div>
+
+        <div class="about-visual">
+          <img class="about-photo" src="./assets/about-plane.png" alt="هواپیما با لوگوی راهکار تجارت پویا" loading="lazy" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Dark platform section ===== -->
+    <section class="section section-dark section-services" id="platform-preview">
+      <div class="section-services-wave" aria-hidden="true">
+        <img class="globe-wave" src="./assets/globe-wave.png" width="1917" height="273" alt="" loading="lazy" decoding="async" />
+      </div>
+      <div class="container">
+        <div class="dark-head">
+          <p class="svc-eyebrow">از <span>دانش فنی</span> تا ساخت و تأمین قطعات</p>
+          <h2 class="dark-title">خدمات شرکت پویا تدبیر کارآمد</h2>
+        </div>
+
+        <div class="svc-grid svc-grid-6">
+          <a class="svc-card" href="#transfer" aria-labelledby="svc-battery-title">
+            <div class="svc-heading">
+              <span class="svc-en" lang="en" dir="ltr">BATTERY TECHNOLOGY</span>
+              <h3 id="svc-battery-title">فناوری باتری و انرژی</h3>
+            </div>
+            <span class="svc-ic" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="13" width="35" height="23" rx="4"/><path d="M43 20v9M12 20v9M30 20v9M17 7h6"/><path d="M24 18l-6 8h8l-5 7"/></svg>
+            </span>
+            <p>سلول، پک و قطعات سیستم‌های قابل شارژ برای کاربردهای صنعتی.</p>
+            <span class="svc-cta">مشاهده جزئیات بیشتر <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 17L7 7M7 7v8M7 7h8"/></svg></span>
+          </a>
+
+          <a class="svc-card" href="#transfer" aria-labelledby="svc-electronic-title">
+            <div class="svc-heading">
+              <span class="svc-en" lang="en" dir="ltr">ELECTRONIC COMPONENTS</span>
+              <h3 id="svc-electronic-title">تأمین قطعات الکترونیک</h3>
+            </div>
+            <span class="svc-ic" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="11" y="11" width="26" height="26" rx="4"/><rect x="18" y="18" width="12" height="12" rx="1"/><path d="M18 5v6M24 5v6M30 5v6M18 37v6M24 37v6M30 37v6M5 18h6M5 24h6M5 30h6M37 18h6M37 24h6M37 30h6"/></svg>
+            </span>
+            <p>انتخاب و تأمین قطعات بر اساس مشخصات فنی و نیاز پروژه‌های شما.</p>
+            <span class="svc-cta">مشاهده جزئیات بیشتر <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 17L7 7M7 7v8M7 7h8"/></svg></span>
+          </a>
+
+          <a class="svc-card" href="#transfer" aria-labelledby="svc-industrial-title">
+            <div class="svc-heading">
+              <span class="svc-en" lang="en" dir="ltr">PRECISION MANUFACTURING</span>
+              <h3 id="svc-industrial-title">ساخت قطعات صنعتی دقیق</h3>
+            </div>
+            <span class="svc-ic" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 42h36M10 42V8h25v11M10 16h15M25 8v14h12v-8H25M31 22v7M27 29h8M31 29v5M18 42V31h6M24 36h14v6"/><circle cx="17" cy="23" r="2"/></svg>
+            </span>
+            <p>ساخت CNC و مونتاژ قطعات تخصصی، متناسب با نقشه و نیاز فنی.</p>
+            <span class="svc-cta">مشاهده جزئیات بیشتر <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 17L7 7M7 7v8M7 7h8"/></svg></span>
+          </a>
+
+          <a class="svc-card" href="./contact.html" aria-labelledby="svc-instrument-title">
+            <div class="svc-heading">
+              <span class="svc-en" lang="en" dir="ltr">INSTRUMENTATION SYSTEMS</span>
+              <h3 id="svc-instrument-title">طراحی سیستم‌های ابزار دقیق</h3>
+            </div>
+            <span class="svc-ic" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="7" width="38" height="29" rx="4"/><path d="M12 25h6l4-9 6 14 4-8h5M18 42h12M24 36v6M11 12h1M16 12h1"/></svg>
+            </span>
+            <p>طراحی و ساخت راهکارهای اندازه‌گیری، پایش و کنترل فرآیندهای صنعتی.</p>
+            <span class="svc-cta">مشاهده جزئیات بیشتر <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 17L7 7M7 7v8M7 7h8"/></svg></span>
+          </a>
+
+          <a class="svc-card" href="#transfer" aria-labelledby="svc-knowledge-title">
+            <div class="svc-heading">
+              <span class="svc-en" lang="en" dir="ltr">KNOWLEDGE TRANSFER</span>
+              <h3 id="svc-knowledge-title">انتقال دانش فنی</h3>
+            </div>
+            <span class="svc-ic" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M24 13C18 9 11 8 5 10v27c7-2 13 0 19 4 6-4 12-6 19-4V10c-6-2-13-1-19 3zM24 13v28M11 17c3 0 5 .6 8 2M11 24c3 0 5 .6 8 2M30 19l3 3 5-6M30 28h7"/></svg>
+            </span>
+            <p>مهندسی معکوس، نمونه‌سازی و همراهی فنی در مسیر توسعهٔ محصول.</p>
+            <span class="svc-cta">مشاهده جزئیات بیشتر <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 17L7 7M7 7v8M7 7h8"/></svg></span>
+          </a>
+
+          <a class="svc-card" href="./contact.html" aria-labelledby="svc-export-title">
+            <div class="svc-heading">
+              <span class="svc-en" lang="en" dir="ltr">INDUSTRIAL PARTS EXPORT</span>
+              <h3 id="svc-export-title">صادرات قطعات باتری و صنعتی</h3>
+            </div>
+            <span class="svc-ic" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 16l16-8 16 8-16 8zM5 16v20l16 8 10-5M21 24v20M13 12l16 8M29 31h14M38 26l5 5-5 5M37 16v6"/></svg>
+            </span>
+            <p>هماهنگی تأمین و تحویل قطعات صادراتی، متناسب با درخواست مشتری.</p>
+            <span class="svc-cta">مشاهده جزئیات بیشتر <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 17L7 7M7 7v8M7 7h8"/></svg></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Company activities ===== -->
+    <section class="section section-about" id="transfer" aria-labelledby="activities-title">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-copy">
+            <span class="section-tag">دانش، فناوری و تجارت در کنار هم</span>
+            <h2 class="section-title" id="activities-title">فعالیت‌های شرکت پویا تدبیر کارآمد</h2>
+            <p class="about-lead">
+              <span>فعالیت‌های عمدهٔ پویا تدبیر کارآمد، صادرات دانش فنی و ارائهٔ لایسنس فناوری است.</span>
+              <span>این شرکت در حوزهٔ فعالیت‌های تجاری و واردات باتری و قطعات الکتریکی فعالیت می‌کند.</span>
+              <span>واردات قطعات صنعتی و تأمین نیازهای فنی صنایع نیز از دیگر زمینه‌های فعالیت شرکت است.</span>
+            </p>
+            <a class="btn-primary about-cta" href="./contact.html">
+              <span>شروع همکاری</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 17L7 7M7 7h8M7 7v8"/></svg>
+            </a>
+          </div>
+
+          <div class="about-visual">
+            <img class="about-photo" src="./assets/company-activities.png" width="708" height="356" alt="تصویر کشتی کانتینری برای معرفی فعالیت‌های تجاری و واردات کالا" loading="lazy" decoding="async" />
+          </div>
+        </div>
+
+        <div class="about-activities" aria-label="حوزه‌های اصلی فعالیت شرکت">
+          <article class="about-activity">
+            <div><h3>صادرات دانش فنی</h3><p>انتقال دانش و راهکارهای فنی به صنایع هدف</p></div>
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 13c-6-4-12-5-19-3v27c7-2 13 0 19 4 6-4 12-6 19-4V10c-7-2-13-1-19 3zM24 13v28M11 18l7 2M11 25l7 2M30 18l7-2M30 25l7-2"/></svg>
+          </article>
+          <article class="about-activity">
+            <div><h3>لایسنس فناوری</h3><p>ارائهٔ مجوز بهره‌برداری و انتقال فناوری</p></div>
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M27 41H12a5 5 0 0 1-5-5V10a5 5 0 0 1 5-5h22a5 5 0 0 1 5 5v12M15 14h16M15 22h10M15 30h6"/><circle cx="34" cy="31" r="7"/><path d="M30 37l-2 7 6-3 6 3-2-7M31 31l2 2 4-4"/></svg>
+          </article>
+          <article class="about-activity">
+            <div><h3>واردات باتری و قطعات</h3><p>تأمین باتری، قطعات الکتریکی و صنعتی</p></div>
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17l19-9 19 9-19 9zM5 17v23l19 8 19-8V17M24 26v22M14 13l19 9M24 1v10M20 7l4 4 4-4"/></svg>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== UPS battery and parts export ===== -->
+    <section class="section section-export" id="network" aria-labelledby="export-title">
+      <div class="container export-layout">
+        <div class="export-visual">
+          <img src="./assets/export-container.png" width="450" height="285" alt="کانتینر حمل کالا برای معرفی صادرات باتری و قطعات صنعتی" loading="lazy" decoding="async" />
+        </div>
+        <div class="export-copy">
+          <span class="export-tag">همراه شما در <strong>صادرات باتری و قطعات</strong></span>
+          <h2 id="export-title">صادرات باتری‌های <bdi lang="en">UPS</bdi> و قطعات صنعتی</h2>
+          <p class="export-description">
+            <span>پویا تدبیر کارآمد در زمینهٔ صادرات باتری‌های <bdi lang="en">UPS</bdi> و قطعات مرتبط فعالیت می‌کند.</span>
+            <span>انتخاب باتری و قطعات با توجه به نیاز سیستم‌های برق اضطراری و کاربردهای صنعتی انجام می‌شود.</span>
+            <span>تأمین قطعات الکتریکی و صنعتی نیز بخشی از فعالیت‌های صادراتی این شرکت است.</span>
+            <span>مشخصات فنی، بسته‌بندی و ارسال محموله‌ها بر اساس نیاز مشتری هماهنگ می‌شود.</span>
+          </p>
+          <a class="btn-primary export-cta" href="./contact.html">
+            <span>درخواست همکاری صادراتی</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 17L7 7M7 7h8M7 7v8"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Articles / PTK journal ===== -->
+    <section class="section section-journal" id="news" aria-labelledby="journal-title">
+      <div class="container">
+        <div class="news-head">
+          <div>
+            <span class="journal-label"><span aria-hidden="true"></span> مجلهٔ پویا تدبیر</span>
+            <h2 class="section-title" id="journal-title">دانش و تجربه برای <span>تصمیم‌های بهتر</span></h2>
+          </div>
+          <p class="journal-intro">نگاهی کاربردی به دنیای باتری، تجارت صنعتی و انتقال فناوری؛ از شناخت محصول تا انتخاب مسیر همکاری.</p>
+        </div>
+        <div class="news-grid">
+          <article class="news-card">
+            <div class="news-thumb news-thumb--battery" aria-hidden="true">
+              <span class="news-art-label" lang="en" dir="ltr">ENERGY / 01</span>
+              <img class="news-thumb__img" src="./assets/news-battery.svg" alt="نمای صنعتی باتری و انرژی" loading="lazy" decoding="async" />
+            </div>
+            <div class="news-body">
+              <div class="news-meta"><span class="news-tag">باتری و انرژی</span><span>۳ دقیقه مطالعه</span></div>
+              <h3 id="article-ups-title">چگونه باتری UPS مناسب کاربرد صنعتی را انتخاب کنیم؟</h3>
+              <p>ظرفیت، زمان پشتیبانی و شرایط محیطی؛ معیارهایی که پیش از انتخاب باتری باید بشناسید.</p>
+              <button class="news-cta" type="button" data-article="article-ups" aria-haspopup="dialog" aria-label="مطالعه مقاله: انتخاب باتری UPS"><span>مطالعه مقاله</span><span class="news-cta-icon" aria-hidden="true">↖</span></button>
+            </div>
+          </article>
+          <article class="news-card">
+            <div class="news-thumb news-thumb--export" aria-hidden="true">
+              <span class="news-art-label" lang="en" dir="ltr">TRADE / 02</span>
+              <img class="news-thumb__img" src="./assets/news-export.svg" alt="نمای صادرات و حمل کانتینری" loading="lazy" decoding="async" />
+            </div>
+            <div class="news-body">
+              <div class="news-meta"><span class="news-tag">تجارت و صادرات</span><span>۳ دقیقه مطالعه</span></div>
+              <h3 id="article-export-title">از مشخصات فنی تا بسته‌بندی؛ مسیر صادرات باتری و قطعات</h3>
+              <p>مروری بر اطلاعات محصول، مدارک و نکات حمل برای برنامه‌ریزی دقیق‌تر یک سفارش صادراتی.</p>
+              <button class="news-cta" type="button" data-article="article-export" aria-haspopup="dialog" aria-label="مطالعه مقاله: صادرات باتری و قطعات"><span>مطالعه مقاله</span><span class="news-cta-icon" aria-hidden="true">↖</span></button>
+            </div>
+          </article>
+          <article class="news-card">
+            <div class="news-thumb news-thumb--license" aria-hidden="true">
+              <span class="news-art-label" lang="en" dir="ltr">KNOWLEDGE / 03</span>
+              <img class="news-thumb__img" src="./assets/news-license.svg" alt="نمای لایسنس فناوری و انتقال دانش" loading="lazy" decoding="async" />
+            </div>
+            <div class="news-body">
+              <div class="news-meta"><span class="news-tag">انتقال فناوری</span><span>۳ دقیقه مطالعه</span></div>
+              <h3 id="article-license-title">لایسنس فناوری؛ پلی میان دانش فنی و کاربرد صنعتی</h3>
+              <p>تفاوت مجوز بهره‌برداری با انتقال مالکیت و نکاتی که در یک همکاری فناورانه اهمیت دارند.</p>
+              <button class="news-cta" type="button" data-article="article-license" aria-haspopup="dialog" aria-label="مطالعه مقاله: لایسنس فناوری"><span>مطالعه مقاله</span><span class="news-cta-icon" aria-hidden="true">↖</span></button>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <dialog class="article-reader" id="article-reader" aria-labelledby="article-reader-title">
+        <div class="article-reader-bar"><span>مجلهٔ پویا تدبیر · مقالهٔ آموزشی</span><button type="button" class="article-reader-close" aria-label="بستن مقاله" autofocus>✕</button></div>
+        <div class="article-reader-content" id="article-reader-content"></div>
+      </dialog>
+
+      <template id="article-ups">
+        <span class="article-reader-category">باتری و انرژی · ۳ دقیقه مطالعه</span>
+        <h2>چگونه باتری UPS مناسب کاربرد صنعتی را انتخاب کنیم؟</h2>
+        <p class="article-reader-lead">انتخاب باتری برای منبع تغذیهٔ بدون وقفه، فقط مقایسهٔ ظرفیت یا قیمت نیست. باتری باید با طراحی UPS، نوع بار و شرایط محل نصب سازگار باشد تا زمان پشتیبانی مورد نیاز به‌درستی برآورد شود.</p>
+        <h3>۱. بار مصرفی و زمان پشتیبانی را مشخص کنید</h3>
+        <p>ابتدا توان واقعی تجهیزات و مدت مورد نیاز برای ادامهٔ کار یا خاموش‌کردن ایمن آن‌ها را ثبت کنید. توان نامی UPS به‌تنهایی زمان پشتیبانی را تعیین نمی‌کند. برای انتخاب ظرفیت، از جداول دشارژ سازنده، بازده دستگاه و حاشیهٔ مناسب برای فرسودگی باتری استفاده کنید؛ یک محاسبهٔ سادهٔ آمپرساعت همیشه کافی نیست.</p>
+        <h3>۲. سازگاری با دستگاه را بررسی کنید</h3>
+        <p>ولتاژ بانک باتری، تعداد باتری‌های سری، جریان شارژ و تنظیمات شارژر باید با مشخصات سازندهٔ UPS هماهنگ باشد. باتری‌های سرب‌اسیدی و لیتیومی الزاماً جایگزین مستقیم یکدیگر نیستند. استفاده از فناوری متفاوت ممکن است به شارژر، سامانهٔ مدیریت باتری و تأیید سازنده نیاز داشته باشد.</p>
+        <h3>۳. محیط نصب و نگهداری را جدی بگیرید</h3>
+        <p>دما، تهویه، فضای نصب و دسترسی برای سرویس بر عملکرد و عمر باتری اثر دارند. دمای بالاتر می‌تواند فرسودگی را شتاب دهد. برنامهٔ بازدید، بررسی اتصالات و آزمون ظرفیت را مطابق دستورالعمل سازنده و با کمک نیروی متخصص تنظیم کنید؛ تعویض یا اتصال بانک باتری کار بدون خطر نیست.</p>
+        <aside class="article-reader-note">پیش از خرید، مدل UPS، مشخصات بار، زمان پشتیبانی و شرایط محیطی را در یک برگهٔ فنی جمع‌بندی کنید. این مطلب راهنمای عمومی است و جایگزین طراحی و تأیید مهندسی نمی‌شود.</aside>
+      </template>
+      <template id="article-export">
+        <span class="article-reader-category">تجارت و صادرات · ۳ دقیقه مطالعه</span>
+        <h2>از مشخصات فنی تا بسته‌بندی؛ مسیر صادرات باتری و قطعات</h2>
+        <p class="article-reader-lead">یک سفارش صادراتی موفق از تعریف دقیق کالا آغاز می‌شود. پیش از هماهنگی حمل، اطلاعات فنی، الزامات مقصد و مسئولیت‌های طرفین باید روشن باشند تا مغایرت‌ها پیش از ارسال شناسایی شوند.</p>
+        <h3>۱. پروندهٔ فنی سفارش را کامل کنید</h3>
+        <p>برای باتری، نوع شیمی، ظرفیت، ولتاژ، وزن و مدل را ثبت کنید. برای قطعات صنعتی نیز کد قطعه، نقشه یا مشخصات فنی، تعداد و شرایط پذیرش کالا اهمیت دارند. تطبیق این اطلاعات میان پیش‌فاکتور، سفارش و فهرست بسته‌بندی به کاهش اشتباه کمک می‌کند.</p>
+        <h3>۲. الزامات حمل را متناسب با نوع باتری تعیین کنید</h3>
+        <p>باتری‌ها بسته به شیمی، وضعیت و روش حمل ممکن است مشمول مقررات کالای خطرناک شوند. با حمل‌کنندهٔ مجاز دربارهٔ طبقه‌بندی، مدارک ایمنی، بسته‌بندی و برچسب‌ها هماهنگ کنید. برای باتری‌های لیتیومی، مدارکی مانند خلاصهٔ آزمون UN 38.3 ممکن است لازم باشد؛ الزامات حمل هوایی، دریایی و زمینی یکسان نیستند و باید نسخهٔ جاری مقررات بررسی شود.</p>
+        <h3>۳. بسته‌بندی و مسئولیت تحویل را روشن کنید</h3>
+        <p>جلوگیری از اتصال کوتاه پایانه‌ها، تثبیت کالا در بسته و حفاظت در برابر ضربه و رطوبت باید طبق الزامات قابل اعمال انجام شود. برای قطعات حساس از حفاظت مناسب ضدالکتریسیتهٔ ساکن استفاده کنید. شرایط تحویل، بیمه، مدارک گمرکی و مسئولیت هزینه‌ها را در قرارداد مشخص کنید.</p>
+        <aside class="article-reader-note">مقررات مقصد، محدودیت‌های تجاری و الزامات حمل می‌توانند تغییر کنند. پیش از ارسال هر محموله، شرایط جاری را با متخصص گمرکی و حمل‌کنندهٔ مربوط بررسی کنید.</aside>
+      </template>
+      <template id="article-license">
+        <span class="article-reader-category">انتقال فناوری · ۳ دقیقه مطالعه</span>
+        <h2>لایسنس فناوری؛ پلی میان دانش فنی و کاربرد صنعتی</h2>
+        <p class="article-reader-lead">لایسنس فناوری توافقی برای استفاده از یک فناوری یا دارایی فکری در محدودهٔ مشخص است. این مجوز می‌تواند مسیر بهره‌برداری از دانش را فراهم کند، اما لزوماً به معنی انتقال مالکیت فناوری نیست.</p>
+        <h3>۱. موضوع مجوز را دقیق تعریف کنید</h3>
+        <p>مشخص کنید مجوز به چه چیزی مربوط است: اختراع، نرم‌افزار، نقشه‌های مهندسی، فرآیند تولید یا دانش فنی محرمانه. قلمرو جغرافیایی، مدت، حوزهٔ کاربرد و انحصاری یا غیرانحصاری‌بودن مجوز باید روشن باشد. حق اعطای مجوز به دیگران نیز نیازمند توافق صریح است.</p>
+        <h3>۲. انتقال دانش را به خروجی‌های قابل تحویل تبدیل کنید</h3>
+        <p>دریافت مجوز همیشه به معنی دریافت آموزش یا توان ساخت نیست. اگر همکاری شامل انتقال دانش است، فهرست مستندات، جلسات آموزشی، پشتیبانی و معیارهای پذیرش را تعیین کنید. مسئولیت به‌روزرسانی فناوری و مالکیت بهبودهایی که در طول همکاری ایجاد می‌شوند نیز باید مشخص شود.</p>
+        <h3>۳. تعهدات مالی و محرمانگی را بررسی کنید</h3>
+        <p>پرداخت اولیه، حق امتیاز، شیوهٔ گزارش‌گیری و شرایط خاتمهٔ همکاری از اجزای مهم قراردادند. برای حفاظت از دانش محرمانه، دسترسی‌ها و تعهدات طرفین را تعریف کنید. همچنین بررسی مالکیت و اختیار اعطای مجوز توسط ارائه‌دهنده، پیش از امضای قرارداد ضروری است.</p>
+        <aside class="article-reader-note">این مطلب آشنایی عمومی با مفهوم لایسنس است، نه مشاورهٔ حقوقی. قرارداد نهایی باید با توجه به قوانین قابل اعمال و نظر مشاور حقوقی و فنی تنظیم شود.</aside>
+      </template>
+    </section>
+
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer">
+    <div class="footer-glow" aria-hidden="true"></div>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="footer-logo" href="./index.html" aria-label="پویا تدبیر کارآمد — صفحه اصلی">
+            <img class="footer-logo__img" src="./assets/logo-src.jpg" width="52" height="52" alt="لوگوی پویا تدبیر کارآمد" loading="lazy" />
+            <span class="footer-logo__text"><b>پویا تدبیر کارآمد</b><i>شرکت دانش‌بنیان انتقال دانش و صادرات</i></span>
+          </a>
+          <p>ارائه‌ی راه‌حل‌های یکپارچه‌ی زنجیره‌ی تأمین، تولید باتری، قطعات صنعتی و تشریفات ترخیص تخصصی کالا با بالاترین دقت و استانداردهای جهانی.</p>
+          <div class="footer-legal">
+            <span><span class="material-symbols-outlined" aria-hidden="true">verified</span>شماره ثبت ۵۴۸۹۲۱</span>
+            <span><span class="material-symbols-outlined" aria-hidden="true">gavel</span>مجوز رسمی فورواردری و گمرکی</span>
+          </div>
+        </div>
+        <div class="footer-col">
+          <b>خدمات تخصصی</b>
+          <a href="#transfer">تولید باتری</a>
+          <a href="#transfer">قطعات صنعتی</a>
+          <a href="#transfer">انتقال دانش فنی</a>
+          <a href="./contact.html">لجستیک و ترخیص</a>
+        </div>
+        <div class="footer-col">
+          <b>سامانه و زیرساخت</b>
+          <a href="#platform-preview">رهگیری آنلاین محموله</a>
+          <a href="#transfer">ماشین‌حساب حقوق</a>
+          <a href="#news">استعلام تعرفه</a>
+          <a href="#transfer">مستندات و قوانین</a>
+        </div>
+        <div class="footer-col footer-contact">
+          <b>ارتباط و شعب</b>
+          <a href="tel:02166066284" class="footer-contact__row"><span class="material-symbols-outlined" aria-hidden="true">call</span><span class="mono" dir="ltr">۰۲۱-۶۶۰۶۶۲۸۴</span></a>
+          <a href="mailto:h.attaran@gmail.com" class="footer-contact__row"><span class="material-symbols-outlined" aria-hidden="true">mail</span><span class="mono" dir="ltr">h.attaran@gmail.com</span></a>
+          <span class="footer-contact__row"><span class="material-symbols-outlined" aria-hidden="true">location_on</span><span>تهران، سهروردی، خیابان زینالی، خیابان عشوری، پلاک ۴۰</span></span>
+          <div class="footer-social">
+            <a href="tel:02166066284" aria-label="تماس تلفنی"><span class="material-symbols-outlined" aria-hidden="true">call</span></a>
+            <a href="mailto:h.attaran@gmail.com" aria-label="ایمیل"><span class="material-symbols-outlined" aria-hidden="true">mail</span></a>
+            <a href="./contact.html" aria-label="صفحه تماس با ما"><span class="material-symbols-outlined" aria-hidden="true">chat</span></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© ۲۰۲۵ تمامی حقوق مادی و معنوی متعلق به شرکت پویا تدبیر کارآمد است.</p>
+        <div class="footer-links"><a href="./about.html">درباره ما</a><a href="./contact.html">تماس با ما</a><a href="#">حریم خصوصی</a><a href="#">شرایط و قوانین</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <button class="to-top" id="to-top" type="button" aria-label="بازگشت به بالا"><span class="material-symbols-outlined" aria-hidden="true">arrow_upward</span></button>
+
+  <script src="./script.js?v=glass-5" defer></script>
+</body>
+</html>

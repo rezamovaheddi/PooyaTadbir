@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<title>responsive preview</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #8a8f98; }
+  body { display: flex; justify-content: center; overflow: hidden; }
+  .frame { position: relative; background: #fff; overflow: hidden; }
+  iframe { display: block; border: 0; background: #fff; }
+</style>
+</head>
+<body>
+<script>
+  const q = new URLSearchParams((location.hash || location.search).replace(/^#/, ''));
+  const page = q.get('p') || 'index.html';
+  const w = q.get('w') || '390';
+  const off = Number(q.get('off') || 0);
+  const h = Number(q.get('h') || 12000);
+  const frame = document.createElement('div');
+  frame.className = 'frame';
+  frame.style.width = w + 'px';
+  frame.style.height = '100vh';
+  const ifr = document.createElement('iframe');
+  ifr.src = page + (page.includes('?') ? '&' : '?') + 'view=' + w;
+  ifr.style.width = w + 'px';
+  ifr.style.height = h + 'px';
+  ifr.style.marginTop = (-off) + 'px';
+  frame.appendChild(ifr);
+  document.body.appendChild(frame);
+</script>
+</body>
+</html>
