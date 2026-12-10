@@ -167,30 +167,18 @@ const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 })();
 
 /* ---------- Forms (contact) ---------- */
-function wireForm(formId, noteSel) {
-  const form = document.getElementById(formId);
-  if (!form) return;
-  form.addEventListener('submit', e => {
-    e.preventDefault();
-    const note = noteSel ? document.querySelector(noteSel) : null;
-    let ok = true;
-    $$('input[required], select[required], textarea[required]', form).forEach(f => {
-      f.classList.remove('err');
-      const bad = f.type === 'email' ? /\S+@\S+\.\S+/.test(f.value) ? false : true : !f.value.trim();
-      if (bad) { f.classList.add('err'); ok = false; }
-    });
-    if (!ok) {
-      if (note) { note.textContent = 'لطفاً فیلدهای الزامی را تکمیل کنید.'; note.classList.add('bad'); }
-      return;
-    }
-    if (note) {
-      note.classList.remove('bad');
-      note.textContent = 'درخواست شما با موفقیت ثبت شد. تیم ما به‌زودی با شما تماس خواهد گرفت.';
-    }
-    form.reset();
-  });
-}
-wireForm('contact-form', '#form-note');
+const contactForm = document.getElementById('contact-form');
+contactForm?.addEventListener('submit', event => {
+  event.preventDefault();
+  const topic = document.getElementById('c-topic').value || 'درخواست همکاری';
+  const body = ['c-name', 'c-email', 'c-msg']
+    .map(id => document.getElementById(id).value.trim())
+    .join('\n\n');
+  document.getElementById('form-note').textContent =
+    'ارسال نهایی را در برنامهٔ ایمیل انجام دهید. اگر باز نشد، پیام را به h.attaran@gmail.com ایمیل کنید.';
+  window.location.href = 'mailto:h.attaran@gmail.com?subject=' + encodeURIComponent(topic)
+    + '&body=' + encodeURIComponent(body);
+});
 
 /* ---------- Journal article reader ---------- */
 (function articles() {

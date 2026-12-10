@@ -5,9 +5,9 @@
   <meta content="width=device-width, initial-scale=1.0" name="viewport" />
   <title>تماس با ما | پویا تدبیر کارآمد</title>
   <meta name="description" content="تماس با پویا تدبیر کارآمد؛ استعلام نرخ، مشاوره‌ی فنی، درخواست همکاری و هماهنگی صادرات قطعات باتری و صنعتی. پاسخ‌گویی ظرف ۲۴ ساعت کاری." />
-  <link rel="stylesheet" href="./styles.css?v=modern-1" />
+  <link rel="stylesheet" href="./styles.css?v=company-3" />
 </head>
-<body>
+<body class="contact-page">
   <a class="skip-link" href="#main-content">پرش به محتوا</a>
 
   <!-- ===== Floating glass header ===== -->
@@ -77,11 +77,46 @@
         <h1>شروع همکاری با پویا تدبیر کارآمد</h1>
         <p>برای استعلام نرخ، مشاوره‌ی فنی، درخواست همکاری یا هماهنگی صادرات، با ما در ارتباط باشید. تیم ما معمولاً ظرف ۲۴ ساعت کاری پاسخ می‌دهد.</p>
         <div class="page-hero__actions">
-          <a class="btn-ghost-glass" href="mailto:h.attaran@gmail.com">ارسال ایمیل</a>
+          <a class="btn-ghost-glass" href="#contact-form">نوشتن پیام</a>
           <a class="btn-primary" href="tel:02166066284">
             <span>تماس تلفنی</span>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.35 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.35 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
           </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Contact form ===== -->
+    <section class="section section-contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-info">
+            <span class="section-tag">ارتباط مستقیم</span>
+            <h2 class="section-title" id="contact-title">در کنار شما، از اولین استعلام تا تحویل</h2>
+            <p>اگر مشخصات فنی، حجم سفارش یا نیاز صادراتی خود را با ما در میان بگذارید، مسیر پیشنهادی تأمین، تولید یا انتقال دانش را بررسی می‌کنیم. برای پرونده‌های فنی، ارسال نقشه، کد قطعه یا برگه‌ی مشخصات به تسریع بررسی کمک می‌کند.</p>
+            <ul class="contact-list">
+              <li><svg class="material-symbols-outlined" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="./assets/icons.svg#location_on" /></svg> دفتر مرکزی:
+تهران، سهروردی، خیابان زینالی، خیابان عشوری، پلاک ۴۰</li>
+              <li><svg class="material-symbols-outlined" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="./assets/icons.svg#call" /></svg> <span class="mono" dir="ltr">۰۲۱-۶۶۰۶۶۲۸۴</span></li>
+              <li><svg class="material-symbols-outlined" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="./assets/icons.svg#mail" /></svg> <span class="mono" dir="ltr">h.attaran@gmail.com</span></li>
+            </ul>
+            <div class="contact-note">
+              <svg class="material-symbols-outlined" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="./assets/icons.svg#info" /></svg>
+              <p>برای درخواست‌های مرتبط با حمل باتری، نوع شیمی، ظرفیت و مقصد محموله را ذکر کنید تا الزامات حمل از ابتدا بررسی شود.</p>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contact-form" aria-labelledby="message-title">
+            <h2 id="message-title">پیام شما</h2>
+            <div class="field"><label for="c-name">نام و نام خانوادگی <span class="req">*</span></label><input id="c-name" type="text" required autocomplete="name" placeholder="نام شما" /></div>
+            <div class="field"><label for="c-email">ایمیل سازمانی <span class="req">*</span></label><input id="c-email" dir="ltr" type="email" required autocomplete="email" placeholder="you@company.com" /></div>
+            <div class="field"><label for="c-topic">موضوع</label>
+              <select id="c-topic"><option value="">انتخاب کنید</option><option>صادرات قطعات باتری</option><option>انتقال دانش فنی</option><option>لجستیک و ترخیص</option><option>همکاری فنی</option></select>
+            </div>
+            <div class="field"><label for="c-msg">پیام شما <span class="req">*</span></label><textarea id="c-msg" rows="5" required placeholder="جزئیات درخواست…"></textarea></div>
+            <button type="submit" class="btn btn-primary btn-block">ادامه در برنامهٔ ایمیل</button>
+            <p class="form-note" id="form-note" role="status"></p>
+          </form>
         </div>
       </div>
     </section>
@@ -120,39 +155,7 @@
       </div>
     </section>
 
-    <!-- ===== Contact form ===== -->
-    <section class="section section-contact" aria-labelledby="contact-title">
-      <div class="container">
-        <div class="contact-grid">
-          <div class="contact-info">
-            <span class="section-tag">ارتباط مستقیم</span>
-            <h2 class="section-title" id="contact-title">در کنار شما، از اولین استعلام تا تحویل</h2>
-            <p>اگر مشخصات فنی، حجم سفارش یا نیاز صادراتی خود را با ما در میان بگذارید، مسیر پیشنهادی تأمین، تولید یا انتقال دانش را بررسی می‌کنیم. برای پرونده‌های فنی، ارسال نقشه، کد قطعه یا برگه‌ی مشخصات به تسریع بررسی کمک می‌کند.</p>
-            <ul class="contact-list">
-              <li><svg class="material-symbols-outlined" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="./assets/icons.svg#location_on" /></svg> دفتر مرکزی:
-تهران، سهروردی، خیابان زینالی، خیابان عشوری، پلاک ۴۰</li>
-              <li><svg class="material-symbols-outlined" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="./assets/icons.svg#call" /></svg> <span class="mono" dir="ltr">۰۲۱-۶۶۰۶۶۲۸۴</span></li>
-              <li><svg class="material-symbols-outlined" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="./assets/icons.svg#mail" /></svg> <span class="mono" dir="ltr">h.attaran@gmail.com</span></li>
-            </ul>
-            <div class="contact-note">
-              <svg class="material-symbols-outlined" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="./assets/icons.svg#info" /></svg>
-              <p>برای درخواست‌های مرتبط با حمل باتری، نوع شیمی، ظرفیت و مقصد محموله را ذکر کنید تا الزامات حمل از ابتدا بررسی شود.</p>
-            </div>
-          </div>
 
-          <form class="contact-form" id="contact-form" novalidate>
-            <div class="field"><label for="c-name">نام و نام خانوادگی <span class="req">*</span></label><input id="c-name" type="text" required autocomplete="name" placeholder="نام شما" /></div>
-            <div class="field"><label for="c-email">ایمیل سازمانی <span class="req">*</span></label><input id="c-email" type="email" required autocomplete="email" placeholder="you@company.com" /></div>
-            <div class="field"><label for="c-topic">موضوع</label>
-              <select id="c-topic"><option value="">انتخاب کنید</option><option>صادرات قطعات باتری</option><option>انتقال دانش فنی</option><option>لجستیک و ترخیص</option><option>همکاری فنی</option></select>
-            </div>
-            <div class="field"><label for="c-msg">پیام شما <span class="req">*</span></label><textarea id="c-msg" rows="5" required placeholder="جزئیات درخواست…"></textarea></div>
-            <button type="submit" class="btn btn-primary btn-block">ارسال درخواست</button>
-            <p class="form-note" id="form-note" role="status"></p>
-          </form>
-        </div>
-      </div>
-    </section>
 
     <!-- ===== Branches ===== -->
     <section class="section branches-section" aria-labelledby="branches-title">
@@ -223,6 +226,6 @@
 
   <button class="to-top" id="to-top" type="button" aria-label="بازگشت به بالا"><svg class="material-symbols-outlined" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="./assets/icons.svg#arrow_upward" /></svg></button>
 
-  <script src="./script.js?v=glass-5" defer></script>
+  <script src="./script.js?v=contact-3" defer></script>
 </body>
 </html>

@@ -3852,3 +3852,51 @@ a.footer-contact__row:hover {
     transform-origin: top center
   }
 }
+
+/* Company pages */
+.about-page .page-hero,
+.contact-page .page-hero {
+  background: linear-gradient(270deg, #071e2cf5 12%, #082b38c9 52%, #09253058),
+    url('./assets/hero-bg.webp') center / cover;
+}
+.about-page .page-hero {
+  background-image: linear-gradient(270deg, #071e2cf5 12%, #082b38cc 54%, #09253052),
+    url('./assets/export-container.png');
+}
+.page-hero__inner {
+  max-width: 1180px;
+}
+.page-hero h1 {
+  max-width: 19ch;
+  font-size: clamp(2.15rem, 4vw, 4rem);
+  text-wrap: balance;
+}
+.page-hero p { max-width: 58ch; }
+.about-page .section-why { background: #fff; }
+.about-page .about-facts {
+  border-inline-start: 3px solid var(--primary);
+  padding-inline-start: 1.15rem;
+}
+.about-page .about-values { background: #edf5f4; }
+.contact-page .section-contact { background: #eff5f5; }
+.contact-page .contact-grid {
+  max-width: 1160px;
+  margin-inline: auto;
+  align-items: center;
+}
+.contact-page .contact-form {
+  background: white;
+  padding: clamp(1.35rem, 4vw, 3rem);
+  border-radius: 22px;
+  border-top: 4px solid var(--primary);
+  box-shadow: 0 16px 48px #123b4410;
+  scroll-margin-top: 95px;
+}
+.contact-form h2 { font-size: 1.65rem; }
+.contact-form .field :is(input, select, textarea) {
+  background: #f7fafb;
+  min-height: 48px;
+}
+.contact-form textarea { resize: vertical; }
+.contact-form .form-note { color: #35555b; }
+.form-note:empty { display: none; }
