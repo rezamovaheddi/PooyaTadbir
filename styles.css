@@ -2285,6 +2285,11 @@ html:has(.article-reader[open]) {
   padding-bottom: var(--space-lg)
 }
 
+/* Keep the card's negative margin inside its container so only the card overlaps the photo. */
+.features-strip-section > .container {
+  display: flow-root;
+}
+
 .features-card {
   position: relative;
   margin-top: -78px;
