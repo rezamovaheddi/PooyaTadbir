@@ -175,9 +175,16 @@ contactForm?.addEventListener('submit', event => {
     .map(id => document.getElementById(id).value.trim())
     .join('\n\n');
   document.getElementById('form-note').textContent =
-    'ارسال نهایی را در برنامهٔ ایمیل انجام دهید. اگر باز نشد، پیام را به h.attaran@gmail.com ایمیل کنید.';
-  window.location.href = 'mailto:h.attaran@gmail.com?subject=' + encodeURIComponent(topic)
+    'پیش‌نویس آماده است. برای ارسال، آن را در برنامهٔ ایمیل باز کنید.';
+  const draft = document.getElementById('email-draft');
+  draft.hidden = false;
+  draft.href = 'mailto:h.attaran@gmail.com?subject=' + encodeURIComponent(topic)
     + '&body=' + encodeURIComponent(body);
+});
+
+contactForm?.addEventListener('input', () => {
+  document.getElementById('email-draft').hidden = true;
+  document.getElementById('form-note').textContent = '';
 });
 
 /* ---------- Journal article reader ---------- */
