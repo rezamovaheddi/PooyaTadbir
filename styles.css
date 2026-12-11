@@ -3948,7 +3948,7 @@ a.footer-contact__row:hover {
   }
 
   .section-export .export-layout {
-    flex-direction: column;
+    flex-direction: column-reverse;
     align-items: stretch;
     gap: 1.25rem;
   }
