@@ -3940,3 +3940,48 @@ a.footer-contact__row:hover {
 .journal-story p, .journal-story aside { line-height: 2.1; color: #344a55; }
 .journal-story h2 { margin: 1.8rem 0 .55rem; font-size: 1.35rem; }
 .journal-story aside { padding: 1rem; margin-top: 2rem; border-inline-start: 3px solid #188478; background: #e6f4f0; }
+
+/* Export feature on compact screens */
+@media (max-width: 768px) {
+  .section-export {
+    padding-block: 2rem 1.5rem;
+  }
+
+  .section-export .export-layout {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 1.25rem;
+  }
+
+  .export-copy {
+    width: 100%;
+  }
+
+  .export-copy h2 {
+    font-size: clamp(1.25rem, 5vw, 1.65rem);
+    line-height: 1.6;
+  }
+
+  .export-description {
+    font-size: .88rem;
+    line-height: 1.95;
+    margin-bottom: 1rem;
+  }
+
+  .export-visual {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+  }
+
+  .export-visual img {
+    width: 100%;
+    height: auto;
+  }
+
+  .section-export .export-cta {
+    max-width: 100%;
+    justify-content: center;
+    text-align: center;
+  }
+}
