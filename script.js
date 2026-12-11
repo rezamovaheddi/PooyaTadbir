@@ -196,7 +196,10 @@ contactForm?.addEventListener('input', () => {
       const el = document.getElementById(id.replace('#', ''));
       if (el) {
         e.preventDefault();
-        el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        const behavior = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+          ? 'auto'
+          : 'smooth';
+        el.scrollIntoView({ behavior, block: 'start' });
         history.replaceState(null, '', id);
       }
     });
